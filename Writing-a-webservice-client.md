@@ -1,0 +1,1 @@
+This is a placeholder for now.  In the short term, there's a simple client at https://github.com/uw-it-aca/uw-restclients-hfs/tree/feature/initial_migration/uw_hfs
